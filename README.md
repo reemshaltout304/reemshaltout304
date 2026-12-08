@@ -247,7 +247,7 @@ A research-oriented machine learning project for Autism Spectrum Disorder classi
 **Egypt-Japan University of Science and Technology (E-JUST)**
 
 B.Sc. in Computer Science — AI and Data Science  
-**2021 – 2025 | CGPA: 3.30 / 4.0**
+**2021 – 2025 **
 
 **Relevant Coursework:**
 Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, Neural Networks, Big Data Analytics, Data Structures, Algorithms, and Database Management.
